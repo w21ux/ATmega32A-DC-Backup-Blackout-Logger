@@ -37,10 +37,10 @@ The ATmega32A monitors the primary supply through its ADC peripheral and provide
 
 # Working Principle
 
-1.During normal operation, the primary DC supply powers the system.
-2.The microcontroller continuously monitors the primary supply voltage using ADC.
-3.Then the primary supply fails, the diode-based circuit allows the battery backup to power the system.
-4.The LCD displays the power failure status, and the buzzer and LED indicators provide notifications.
-5.When the primary supply is restored, the system returns to normal operation.
-6.The SD card logging feature is designed to store power failure and restoration events.
+1. During normal operation, the primary DC supply powers the system.
+2. The microcontroller continuously monitors the primary supply voltage using ADC.
+3. Then the primary supply fails, the diode-based circuit allows the battery backup to power the system.
+4. The LCD displays the power failure status, and the buzzer and LED indicators provide notifications.
+5. When the primary supply is restored, the system returns to normal operation.
+6. The SD card logging feature is designed to store power failure and restoration events.
 
